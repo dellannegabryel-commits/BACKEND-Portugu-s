@@ -1,4 +1,10 @@
+# python instalation
+```bash
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt update
+sudo apt install python3.12
 
+```
 # criar venv
 ```bash
 python3 -m venv venv
